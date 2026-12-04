@@ -9,6 +9,6 @@ import { ImagesConfig } from '@/app/config/images.config';
   templateUrl: './form-container.component.html',
 })
 export class FormContainerComponent {
-  public authHorizontal: string = ImagesConfig.authVertical;
-  public authVertical: string = ImagesConfig.authHorizontal;
+  public authHorizontal: string = ImagesConfig.authHorizontal;
+  public authVertical: string = ImagesConfig.authVertical;
 }
