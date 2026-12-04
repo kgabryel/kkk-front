@@ -106,6 +106,13 @@
   text-decoration: none;
 }
 
+.text-wrap {
+  overflow: visible;
+  overflow-wrap: anywhere;
+  text-overflow: clip;
+  white-space: normal;
+}
+
 @media only screen and (width >= 530px) {
   .two-columns-container > * {
     display: inline-block;

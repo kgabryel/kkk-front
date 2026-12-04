@@ -2,18 +2,6 @@ recipes-recipe-preview {
   width: 450px;
 }
 
-@media screen and (width <= 900px) {
-  recipes-recipe-preview {
-    width: calc(50vw - 10px);
-  }
-}
-
-@media screen and (width <= 600px) {
-  recipes-recipe-preview {
-    width: calc(100vw - 10px);
-  }
-}
-
 .masonry-wrapper {
   display: flex;
   justify-content: space-around;
@@ -31,6 +19,25 @@ recipes-recipe-preview {
   display: inline-block;
   margin-bottom: 10px;
   width: 100%;
+}
+
+@media screen and (width <= 900px) {
+  recipes-recipe-preview {
+    width: calc(50vw - 10px);
+  }
+}
+
+@media screen and (width <= 600px) {
+  recipes-recipe-preview {
+    width: calc(100vw - 10px);
+  }
+
+  .masonry-grid {
+    column-gap: 10px;
+    column-width: 450px;
+    margin: 0 auto;
+    width: 100vw;
+  }
 }
 
 @media screen and (width >= 1000px) {
