@@ -25,3 +25,37 @@ input {
   display: flex;
   flex-direction: column;
 }
+
+@media screen and (width <= 550px) {
+  .ingredient-row {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .ingredient-input {
+    margin-left: 0 !important;
+    width: 100%;
+  }
+
+  .ingredient-row > mat-slide-toggle {
+    margin-bottom: 10px;
+  }
+}
+
+@media screen and (width <= 500px) {
+  .amount-row {
+    align-items: center;
+  }
+
+  .amount-row > div:nth-of-type(2) {
+    flex-direction: column;
+  }
+
+  .amount-input {
+    width: 100%;
+  }
+
+  :host ::ng-deep .amount-row .mat-mdc-form-field-infix {
+    width: auto;
+  }
+}

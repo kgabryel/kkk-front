@@ -51,3 +51,23 @@
     flex-direction: column;
   }
 }
+
+@media screen and (width <= 400px) {
+  .details {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .details > div:first-child {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .details > div:last-child {
+    width: 100%;
+  }
+
+  .portions-input {
+    flex: 1 1 auto;
+  }
+}
